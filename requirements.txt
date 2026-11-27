@@ -2,13 +2,16 @@
 ultralytics>=8.0.0
 torch>=2.0.0
 torchvision>=0.15.0
+facenet-pytorch>=2.5.0
 
-# Image Processing & Visualization
+# Web Dashboard & Data Management
+streamlit>=1.30.0
+pandas>=2.0.0
+
+# Image Processing & Utilities
 matplotlib>=3.5.0
 pillow>=9.0.0
 numpy>=1.23.0
 opencv-python>=4.8.0
-
-# Optional Utilities
 pyyaml>=6.0
 tqdm>=4.65.0

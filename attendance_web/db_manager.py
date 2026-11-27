@@ -143,6 +143,12 @@ def get_all_users() -> List[Dict[str, Any]]:
     users = []
     for r in rows:
         item = dict(r)
+        if item.get("photo_path"):
+            p = Path(item["photo_path"])
+            if not p.exists():
+                local_fallback = REGISTERED_FACES_DIR / p.name
+                if local_fallback.exists():
+                    item["photo_path"] = str(local_fallback)
         if item.get("embedding"):
             try:
                 item["embedding"] = json.loads(item["embedding"])
