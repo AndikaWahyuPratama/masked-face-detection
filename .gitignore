@@ -51,3 +51,10 @@ runs/detect/train-2/
 runs/detect/train-3/
 runs/detect/fmld_v8n_e30/
 runs/**/weights/last.pt
+
+# Cadangan lokal & pengaturan per-komputer (jangan di-push)
+*.bak
+*.bak-*
+attendance_web/settings.json
+attendance_web/settings.json.tmp
+attendance_web/temp_*
